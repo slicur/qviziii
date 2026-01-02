@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Todo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="container">
+    <h1>TODO LIST</h1>
+
+    <div class="controls">
+      <input id="search" class="search" type="text" placeholder="Search note..." />
+      <select id="filter" class="filter">
+        <option value="all">ALL</option>
+        <option value="done">DONE</option>
+        <option value="undone">UNDONE</option>
+      </select>
+      <button id="themeToggle" class="dark-mode">🌙</button>
+    </div>
+
+    <p id="emptyState">No notes yet</p>
+    <ul id="noteList"></ul>
+  </main>
+
+  <button id="addBtn" class="fab">+</button>
+
+  <div id="modal" class="overlay hidden">
+    <form id="noteForm" class="modal">
+      <h2>NOTE</h2>
+
+      <input
+        name="note"
+        type="text"
+        placeholder="Input your note..."
+        required
+      />
+
+      <div class="actions">
+        <button type="button" id="cancelBtn">Cancel</button>
+        <button type="submit">Save</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
